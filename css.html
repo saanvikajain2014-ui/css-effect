@@ -1,0 +1,110 @@
+<!--
+
+1) Start the HTML document.
+
+a) Use `<!DOCTYPE html>` to define the page as an HTML5 document.
+
+b) Open the `<html>` tag.
+
+2) Create the head section.
+
+a) Set the page title as "My Food Menu".
+
+b) Add internal CSS using the `<style>` tag.
+
+3) Style the webpage.
+
+a) Style the `body` with font, background, padding, and text alignment.
+
+b) Style the main heading using `h1`.
+
+4) Use a sibling selector.
+
+a) Use `h1 + p` to style the paragraph placed immediately after the heading.
+
+b) Add background colour, padding, border radius, and text colour.
+
+5) Style the food list.
+
+a) Remove default spacing from the `ul`.
+
+b) Use `ul > li` to style only direct list items.
+
+c) Add font styling, spacing, background colour, and rounded corners.
+
+6) Highlight a specific menu item.
+
+a) Use `nth-child(3)` to target the third list item.
+
+b) Style it as the Chef’s Special.
+
+7) Style the description paragraph.
+
+a) Use `.desc` to target the menu description.
+
+b) Set text colour, spacing, font size, and width.
+
+c) Use `::first-letter` to make the first letter large and bold.
+
+8) Style the links section.
+
+a) Use `.links` to add spacing above the links.
+
+b) Style the anchor tags with colour, border, padding, and rounded corners.
+
+c) Use `a:hover` to change the link style when the mouse moves over it.
+
+9) Create the page content.
+
+a) Add the main heading and intro paragraph.
+
+b) Add a food menu using an unordered list.
+
+c) Add a description paragraph.
+
+d) Add two links: Order Now and See More.
+
+10) Close the `<body>` and `<html>` tags to complete the webpage.
+
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Food Menu</title>
+    <style>
+    h1+p {
+  background: blueviolet;
+  padding: 10px;
+  border-radius: 8px;
+    }
+    ul>li {
+  background: red;
+  padding: 5px;
+  margin: 5px;
+  }
+  ul li:nth-child(1) {
+  background: #ffe082;
+  color: #e65c00;
+}
+  ul >li:nth-child(1,2,3,4) {
+  color: green;
+  font-size: 16px;
+  width: 80%;
+    }
+    </style>
+</head>
+<body>
+    <h1>Welcome to Our Food Menu</h1>
+    <p>Welcome to our delicious food menu!</p>
+    <ul>
+        <li>These are the items on our menu</li>
+        <li>Burger</li>
+        <li>Vegetable Pizza</li>
+        <li>Vegetable Sandwich</li>
+        <li>Salad</li>
+    </ul>
+    <img src="restaurant.jpg" alt="Restaurant Image" width="300">
+</body>
+</html>
